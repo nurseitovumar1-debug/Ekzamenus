@@ -1,7 +1,7 @@
 import { useState } from "react";
-import Todos from "../1/Todos.jsx";
-import Users from "../1/Users.jsx";
-import Photos from "../1/Photos.jsx";
+import Todos from "../Todos.jsx";
+import Users from "../Users.jsx";
+import Photos from "../Photos.jsx";
 import styled from "styled-components";
 
 function Home() {
